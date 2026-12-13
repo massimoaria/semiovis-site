@@ -357,6 +357,7 @@ def french(text: str) -> str:
 
 
 def build() -> None:
+    """External links open in a new tab, except the installer downloads."""
     template = (HERE / "template.html").read_text(encoding="utf-8")
     keys = set(re.findall(r"\{\{(\w+)\}\}", template))
     for lang, strings in S.items():
@@ -372,6 +373,7 @@ def build() -> None:
         for k in ("title", "description", "photo_alt", "shot1_alt", "shot2_alt", "shot3_alt", "plate_label", "au_alt"):
             values[k] = html.escape(re.sub(r"<[^>]+>", "", values[k]), quote=True)
         page = re.sub(r"\{\{(\w+)\}\}", lambda m: values[m.group(1)], template)
+        page = re.sub(r'<a (?![^>]*data-dl="(?:mac|win)")([^>]*href="https?://[^"]*"[^>]*)>', r'<a \1 target="_blank" rel="noopener">', page)
         out = HERE / ("index.html" if lang == "en" else f"{lang}/index.html")
         out.parent.mkdir(exist_ok=True)
         out.write_text(page, encoding="utf-8")
