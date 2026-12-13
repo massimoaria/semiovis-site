@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SemioVis: semiotica sociale visiva sul tuo computer</title>
+<meta name="description" content="Un’app desktop gratuita che legge le immagini con la grammatica del visual design di Kress e van Leeuwen. Analisi representational, interactive e compositional, colour e materiality; ogni etichetta la confermi o la correggi tu.">
+<meta name="theme-color" content="#0f1012">
+<link rel="icon" href="../assets/img/semiovis-simbolo-colore.svg" type="image/svg+xml">
+<link rel="canonical" href="https://massimoaria.github.io/semiovis-site/it/">
+<link rel="alternate" hreflang="en" href="https://massimoaria.github.io/semiovis-site/">
+<link rel="alternate" hreflang="it" href="https://massimoaria.github.io/semiovis-site/it/">
+<link rel="alternate" hreflang="fr" href="https://massimoaria.github.io/semiovis-site/fr/">
+<link rel="alternate" hreflang="es" href="https://massimoaria.github.io/semiovis-site/es/">
+<link rel="alternate" hreflang="x-default" href="https://massimoaria.github.io/semiovis-site/">
+<meta property="og:title" content="SemioVis: semiotica sociale visiva sul tuo computer">
+<meta property="og:description" content="Un’app desktop gratuita che legge le immagini con la grammatica del visual design di Kress e van Leeuwen. Analisi representational, interactive e compositional, colour e materiality; ogni etichetta la confermi o la correggi tu.">
+<meta property="og:image" content="https://massimoaria.github.io/semiovis-site/assets/img/it/05-representational-tab.webp">
+<meta property="og:type" content="website">
+<link rel="preload" href="../assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="SemioVis"><img src="../assets/img/semiovis-orizzontale-negativo.svg" alt="SemioVis" width="128" height="26"></a>
+    <nav aria-label="Sezioni">
+      <a href="#analysis">Analisi</a>
+      <a href="#analyst">La tua revisione</a>
+      <a href="#corpus">Corpus</a>
+      <a href="#offline">Offline</a>
+      <a href="https://github.com/massimoaria/SemioVis">GitHub</a>
+    </nav>
+    <div class="langs" role="navigation" aria-label="Lingua">
+      <a href="../" hreflang="en" lang="en" >EN</a>
+      <a href="../it/" hreflang="it" lang="it" aria-current="true">IT</a>
+      <a href="../fr/" hreflang="fr" lang="fr" >FR</a>
+      <a href="../es/" hreflang="es" lang="es" >ES</a>
+    </div>
+    <a class="btn" href="#download">Scarica</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv" style="--d:0">Semiotica sociale visiva sul tuo computer</span>
+      <h1 class="rv" style="--d:1">Leggi le immagini con la <em>grammatica del visual design</em>.</h1>
+      <p class="lead rv" style="--d:2">SemioVis analizza un’immagine con la grammatica visiva di <i>Reading Images</i> di Kress e van Leeuwen: propone una codifica dei suoi significati representational, interactive e compositional, del colour e della materiality. Ogni etichetta la confermi o la correggi tu, poi esporti un report o un dataset.</p>
+      <div class="cta rv" style="--d:3">
+        <a class="btn primary" data-dl="mac" href="https://github.com/massimoaria/SemioVis/releases/latest">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.3zM13.9 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z"/></svg>
+          <span>Scarica per macOS</span>
+        </a>
+        <a class="btn" data-dl="win" href="https://github.com/massimoaria/SemioVis/releases/latest">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.4 4.5v7H3zM11.4 4.4 21 3v8.5h-9.6zM3 12.5h7.4v7L3 18.5zM11.4 12.5H21V21l-9.6-1.4z"/></svg>
+          <span>Windows</span>
+        </a>
+      </div>
+      <p class="fine rv" style="--d:4">Gratuito e open source (MIT) · versione <span data-version>2.2.0</span> · English, Italiano, Français, Español · <a href="#download">tutti i download</a></p>
+    </div>
+
+    <figure class="plate rv" style="--d:2" data-m="rep" aria-label="Una fotografia analizzata da SemioVis">
+      <div class="plate-tabs" role="tablist" aria-label="Metafunctions">
+        <button role="tab" data-m="rep" aria-selected="true">Representational</button>
+        <button role="tab" data-m="int" aria-selected="false">Interactive</button>
+        <button role="tab" data-m="comp" aria-selected="false">Compositional</button>
+      </div>
+      <div class="frame">
+        <img src="../assets/img/handshake.webp" alt="Due uomini si stringono la mano davanti a un aereo, con altre persone alle spalle (fotografia in bianco e nero)." width="800" height="535">
+        <svg viewBox="0 0 800 535" aria-hidden="true">
+          <!-- compositional: semiotic grid and reading path -->
+          <g class="layer l-comp">
+            <g stroke="#a78bfa" stroke-width="1.2" stroke-dasharray="5 6" fill="none" opacity=".75">
+              <path class="draw" d="M266.7 0V535M533.3 0V535M0 178.3H800M0 356.7H800" style="stroke-dasharray:5 6"/>
+            </g>
+            <g font-size="11" fill="#e9e4ff" opacity=".9">
+              <g class="pop" style="--i:0"><rect x="10" y="10" width="92" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="18" y="24">GIVEN · IDEAL</text></g>
+              <g class="pop" style="--i:1"><rect x="276" y="10" width="48" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="284" y="24">IDEAL</text></g>
+              <g class="pop" style="--i:2"><rect x="543" y="10" width="86" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="551" y="24">NEW · IDEAL</text></g>
+              <g class="pop" style="--i:3"><rect x="10" y="188" width="52" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="18" y="202">GIVEN</text></g>
+              <g class="pop" style="--i:4"><rect x="276" y="188" width="60" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="284" y="202">CENTRE</text></g>
+              <g class="pop" style="--i:5"><rect x="543" y="188" width="42" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="551" y="202">NEW</text></g>
+              <g class="pop" style="--i:6"><rect x="10" y="366" width="90" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="18" y="380">GIVEN · REAL</text></g>
+              <g class="pop" style="--i:7"><rect x="276" y="366" width="46" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="284" y="380">REAL</text></g>
+              <g class="pop" style="--i:8"><rect x="543" y="366" width="84" height="20" rx="4" fill="#0b0c0e" opacity=".7"/><text x="551" y="380">NEW · REAL</text></g>
+            </g>
+            <path class="draw" d="M232 118L159 171L432 136L648 147L560 193L648 257L304 332L344 433L384 519" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round" opacity=".9"/>
+            <g font-size="11" text-anchor="middle" fill="#fff">
+              <g class="pop" style="--i:1"><circle cx="232" cy="118" r="11" fill="#7c5cf0"/><text x="232" y="122">1</text></g>
+              <g class="pop" style="--i:2"><circle cx="159" cy="171" r="11" fill="#7c5cf0"/><text x="159" y="175">2</text></g>
+              <g class="pop" style="--i:3"><circle cx="432" cy="136" r="11" fill="#7c5cf0"/><text x="432" y="140">3</text></g>
+              <g class="pop" style="--i:4"><circle cx="648" cy="147" r="11" fill="#7c5cf0"/><text x="648" y="151">4</text></g>
+              <g class="pop" style="--i:5"><circle cx="560" cy="193" r="11" fill="#7c5cf0"/><text x="560" y="197">5</text></g>
+              <g class="pop" style="--i:6"><circle cx="648" cy="257" r="11" fill="#7c5cf0"/><text x="648" y="261">6</text></g>
+              <g class="pop" style="--i:7"><circle cx="304" cy="332" r="11" fill="#7c5cf0"/><text x="304" y="336">7</text></g>
+              <g class="pop" style="--i:8"><circle cx="344" cy="433" r="11" fill="#7c5cf0"/><text x="344" y="437">8</text></g>
+              <g class="pop" style="--i:9"><circle cx="384" cy="519" r="11" fill="#7c5cf0"/><text x="384" y="523">9</text></g>
+            </g>
+          </g>
+          <!-- representational: participant, roles, process vector -->
+          <g class="layer l-rep">
+            <rect class="draw" x="41" y="31" width="407" height="499" rx="4" fill="none" stroke="#f2a33a" stroke-width="2.5"/>
+            <g class="pop" style="--i:1"><rect x="41" y="8" width="186" height="22" rx="4" fill="#f2a33a"/><text x="49" y="23" font-size="12" fill="#1a1205">persona · Actor, Reacter</text></g>
+            <path class="draw" d="M203 134C330 118 470 108 620 105" fill="none" stroke="#f2a33a" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"/>
+            <path class="pop" style="--i:6" d="M618 94L640 105L618 116Z" fill="#f2a33a"/>
+            <line class="draw" x1="430" y1="455" x2="470" y2="500" stroke="#f2a33a" stroke-width="3"/>
+          </g>
+          <!-- interactive: faces, gaze, angle -->
+          <g class="layer l-int">
+            <g fill="none" stroke="#5aa9f0" stroke-width="2">
+              <rect class="draw" x="160" y="72" width="72" height="84" rx="3" stroke-dasharray="6 5" style="stroke-dasharray:6 5"/>
+              <rect class="draw" x="248" y="209" width="50" height="72" rx="3"/>
+              <rect class="draw" x="344" y="214" width="56" height="80" rx="3"/>
+            </g>
+            <g font-size="11" fill="#06121f">
+              <g class="pop" style="--i:1"><rect x="160" y="50" width="76" height="19" rx="4" fill="#9ec9f2"/><text x="167" y="64">Offer · 53°</text></g>
+              <g class="pop" style="--i:2"><rect x="222" y="187" width="84" height="19" rx="4" fill="#5aa9f0"/><text x="229" y="201">Demand · 8°</text></g>
+              <g class="pop" style="--i:3"><rect x="330" y="290" width="92" height="19" rx="4" fill="#5aa9f0"/><text x="337" y="304">Demand · 25°</text></g>
+            </g>
+            <g class="pop" style="--i:5" fill="none" stroke="#5aa9f0" stroke-width="2"><circle cx="400" cy="500" r="13"/><path d="M400 482V518M382 500H418"/></g>
+          </g>
+        </svg>
+      </div>
+      <div class="card">
+        <div data-for="rep"><div class="k">Representational · Cap. 2–3</div><div class="v">Narrative · non-transactional</div><p>Un Actor emette un vector che non raggiunge nessun Goal riconoscibile (3ª ed., p. 59).</p></div>
+        <div data-for="int" hidden><div class="k">Interactive · Cap. 4–5</div><div class="v">Demand · personal · eye level</div><p>Due volti su tre guardano l’osservatore: è una demand; la ripresa all’eye level suggerisce equality (3ª ed., p. 117).</p></div>
+        <div data-for="comp" hidden><div class="k">Compositional · Cap. 6</div><div class="v">Centred · centre–margin</div><p>Un elemento centrale è il nucleo dell’informazione, gli altri gli stanno intorno come Margin (3ª ed., pp. 198–202).</p></div>
+        <div class="tags"><span>automatico</span><span>Conferma</span><span>Modifica…</span></div>
+      </div>
+      <figcaption class="credit">Fotografia: Israel Government Press Office (pubblico dominio), da Wikimedia Commons. Etichette come le propone SemioVis.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">01</span><h2>Tre metafunctions, e ciò che sta loro intorno.</h2></div><p>Ogni parte dell’analisi segue un capitolo di <i>Reading Images</i> e ne usa le categorie. SemioVis misura ciò che un computer sa misurare (volti, sguardo, linee, saliency, colore) e lo traduce nelle etichette del libro con regole dichiarate.</p></div>
+    <div class="metas rv">
+      <article class="meta rep"><span class="ch">Cap. 2–3</span><h3>Representational</h3><p>Chi e che cosa è rappresentato, e che cosa fa: struttura narrative o conceptual, participants, vectors e i loro ruoli.</p><ul><li>narrative</li><li>conceptual</li><li>Actor · Goal</li><li>vectors</li></ul></article>
+      <article class="meta int"><span class="ch">Cap. 4–5</span><h3>Interactive</h3><p>Come l’immagine si rivolge a chi guarda: demand o offer, social distance dall’inquadratura, vertical e horizontal angle, e modality su otto indicatori.</p><ul><li>demand · offer</li><li>social distance</li><li>angle</li><li>modality</li></ul></article>
+      <article class="meta comp"><span class="ch">Cap. 6</span><h3>Compositional</h3><p>Come sono disposti gli elementi: composizione centred o polarized, information value di ogni zona, salience, framing e reading path.</p><ul><li>Given–New</li><li>Ideal–Real</li><li>salience</li><li>framing</li><li>reading path</li></ul></article>
+      <article class="meta also"><span class="ch">Cap. 7</span><h3>Colour</h3><p>I tratti distintivi del colore, da value e saturation a hue, per l’intera immagine e per ogni colore della sua tavolozza.</p></article>
+      <article class="meta also"><span class="ch">Cap. 7</span><h3>Materiality</h3><p>Una production technology suggerita (hand, recording, synthesizing), con una confidenza dichiarata bassa, e la surface che indichi tu.</p></article>
+      <article class="meta also"><span class="ch">Cap. 6</span><h3>Text</h3><p>La scrittura nell’immagine, letta sul tuo computer, e il suo posto rispetto alla figura: Ideal–Real, Given–New, framing, salience; la relazione immagine–testo la codifichi tu.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="analyst">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="num">02</span>
+      <h2>La macchina propone. Tu decidi.</h2>
+      <p>Le etichette automatiche sono una prima codifica, mai l’ultima parola. Ognuna mostra la regola da cui nasce, e ognuna si può confermare o cambiare.</p>
+      <ul class="points">
+        <li style="--dot:var(--rep)"><b>Conferma o cambia</b> ogni etichetta; la tua versione resta, segnata come tua.</li>
+        <li style="--dot:var(--int)"><b>Disegna sull’immagine</b>: aggiungi participants, vectors d’azione ed eyelines; la struttura viene ricalcolata dalla tua versione.</li>
+        <li style="--dot:var(--comp)"><b>L’interpretazione segue</b>: un breve testo accademico viene riscritto dopo ogni modifica.</li>
+        <li><b>I report dicono chi ha deciso</b>: PDF, Word o HTML, con le sovrapposizioni e le etichette fissate da te.</li>
+      </ul>
+    </div>
+    <figure class="shot rv"><img src="../assets/img/it/05-representational-tab.webp" alt="SemioVis analizza una fotografia: livelli a sinistra, l’immagine con participants e vectors, l’ispettore Representational a destra." width="1600" height="951" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="wrap split flip">
+    <div class="rv">
+      <span class="num">03</span>
+      <h2>Ogni etichetta ha una regola e una pagina.</h2>
+      <p>Nessuna scatola nera. Le regole sono scritte nel codice e documentate etichetta per etichetta, con i riferimenti di pagina per entrambe le edizioni del libro.</p>
+      <ul class="points">
+        <li><b>Pagine per entrambe le edizioni</b>: 2ª (2006) e 3ª (2021), con i termini propri della 3ª (validity, oppositional, speech process).</li>
+        <li><b>Le soglie che il libro non dà</b> sono segnate come scelte implementative, non spacciate per teoria.</li>
+        <li><b>Cautela epistemica</b>: il reading path è una previsione di saliency, Given–New una convenzione; l’app lo dice.</li>
+      </ul>
+    </div>
+    <figure class="shot rv"><img src="../assets/img/it/07-compositional-tab.webp" alt="La scheda Compositional: griglia semiotica con le zone Given, New, Ideal e Real e il reading path numerato." width="1600" height="951" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="corpus">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="num">04</span>
+      <h2>Da un’immagine a un corpus.</h2>
+      <p>Pensato per la ricerca: codificare molte immagini in modo coerente, confrontarle e misurare quanto concordano i codificatori.</p>
+      <ul class="points">
+        <li><b>Cartelle intere</b> analizzate in blocco; filtri e confronto di due immagini fianco a fianco.</li>
+        <li><b>Dati per R o Python</b>: CSV per immagine, participant e zona, e JSON del corpus.</li>
+        <li><b>File di progetto</b> da passare a un secondo codificatore, con immagini, risultati e revisione in un solo file.</li>
+        <li><b>Affidabilità</b>: α di Krippendorff e κ di Cohen per campo, tra SemioVis e un analista o tra analisti.</li>
+      </ul>
+    </div>
+    <figure class="shot rv"><img src="../assets/img/it/14-reliability-table.webp" alt="La vista Affidabilità: accordo per campo con α e κ tra due codificatori." width="1600" height="951" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="offline">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">05</span><h2>Le tue immagini restano sul tuo computer.</h2></div><p>Nessun account, nessun caricamento, nessuna connessione necessaria per l’analisi. I modelli girano in locale; un modello cloud si usa solo se lo scegli tu, con la tua chiave.</p></div>
+    <div class="pillars">
+      <article class="pillar rv">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+        <h3>Offline per impostazione</h3><p>Rilevamento, volti, postura, profondità, OCR e saliency girano sul tuo computer con modelli aperti (Apache-2.0 o MIT). Il testo di interpretazione viene dal primo disponibile fra:</p>
+        <div class="engines"><div><span>Regole interne</span><span>sempre</span></div><div><span>Modello locale (Qwen3.5)</span><span>download facoltativo</span></div><div><span>Claude, OpenAI, Gemini, Mistral</span><span>con la tua chiave</span></div></div>
+      </article>
+      <article class="pillar rv">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-6a3 3 0 0 0-1 .2M20 5v13h-7"/></svg>
+        <h3>Entrambe le edizioni</h3><p>Segui la 3ª edizione (2021), predefinita, o la 2ª (2006): termini, riferimenti di pagina e testo di interpretazione cambiano di conseguenza. Cambiare edizione segna i risultati precedenti come da aggiornare.</p>
+      </article>
+      <article class="pillar rv">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        <h3>Quattro lingue</h3><p>Interfaccia, interpretazioni, report e manuale in inglese, italiano, francese e spagnolo. I termini del libro restano in inglese, come li citano i ricercatori; i dati esportati hanno gli stessi codici in ogni lingua.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="download">
+  <div class="wrap">
+    <div class="head rv"><div><span class="num">06</span><h2>Scarica SemioVis.</h2></div><p>Gratuito per ricerca e didattica. L’app non è ancora firmata: al primo avvio serve un passaggio in più, descritto qui sotto e nel manuale.</p></div>
+    <div class="dl">
+      <article class="os rv">
+        <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.3zM13.9 5.3c.7-.8 1.2-2 1-3.2-1 .1-2.3.7-3 1.5-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.4z"/></svg>macOS</h3>
+        <p>Apple Silicon (M1 o successivi), macOS 14 o più recente.</p>
+        <a class="btn primary" data-dl="mac" href="https://github.com/massimoaria/SemioVis/releases/latest">Scarica il .dmg <small data-size-out></small></a>
+        <span class="meta-line">Primo avvio: doppio clic su “Install SemioVis.command” nell’immagine disco.</span>
+      </article>
+      <article class="os rv">
+        <h3><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.4 4.5v7H3zM11.4 4.4 21 3v8.5h-9.6zM3 12.5h7.4v7L3 18.5zM11.4 12.5H21V21l-9.6-1.4z"/></svg>Windows</h3>
+        <p>Windows su processori x64.</p>
+        <a class="btn primary" data-dl="win" href="https://github.com/massimoaria/SemioVis/releases/latest">Scarica il programma di installazione <small data-size-out></small></a>
+        <span class="meta-line">Se SmartScreen avvisa: Ulteriori informazioni → Esegui comunque.</span>
+      </article>
+      <div class="docs rv">
+        <a data-dl="manual" href="https://github.com/massimoaria/SemioVis/releases/latest"><span>Manuale d’uso</span><span>PDF <span data-size-out></span></span></a>
+        <a href="https://github.com/massimoaria/SemioVis/blob/main/docs/theory.md"><span>Regole e pagine (theory.md, in inglese)</span><span>GitHub</span></a>
+        <a href="https://github.com/massimoaria/SemioVis/releases"><span>Tutte le versioni</span><span>note e file</span></a>
+        <a href="https://github.com/massimoaria/SemioVis"><span>Codice sorgente</span><span>MIT</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cite">
+  <div class="wrap cite">
+    <div class="rv"><span class="num">07</span><h2>Come citare</h2></div>
+    <div class="rv">
+      <div class="ref"><span data-cite>Aria, M. (2026). <i>SemioVis</i> (Version <span data-version>2.2.0</span>) [Computer software]. https://github.com/massimoaria/SemioVis</span><button class="copy" data-done="Copiato">Copia</button></div>
+      <div class="ref book"><span data-cite>Kress, G., &amp; van Leeuwen, T. (2021). <i>Reading Images: The Grammar of Visual Design</i> (3rd ed.). Routledge.</span><button class="copy" data-done="Copiato">Copia</button></div>
+      <div class="ref book"><span data-cite>Kress, G., &amp; van Leeuwen, T. (2006). <i>Reading Images: The Grammar of Visual Design</i> (2nd ed.). Routledge.</span><button class="copy" data-done="Copiato">Copia</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/img/semiovis-simbolo-negativo.svg" alt="" width="34" height="34">
+    <div>
+      <p>SemioVis è software libero rilasciato con licenza MIT, sviluppato da Massimo Aria.</p>
+      <p>Un’implementazione indipendente della grammatica visiva di Gunther Kress e Theo van Leeuwen; non è affiliata agli autori né all’editore di <i>Reading Images</i>.</p>
+      <p>Fotografia d’esempio: Israel Government Press Office, pubblico dominio.</p>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
