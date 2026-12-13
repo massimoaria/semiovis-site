@@ -21,5 +21,6 @@ Methodological terms (Given–New, demand, Actor …) stay in English in every l
 - Fonts: Fraunces and Inter, SIL Open Font License 1.1 (`assets/fonts/OFL-*.txt`).
 - Example photograph: Israel Government Press Office, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Barthelemy_Lambony_shaking_hands_with_Haim_Lior._D656-078.jpg).
 - Screenshots: SemioVis.
+- Portrait of Massimo Aria: from [massimoaria.com](https://massimoaria.com).
 
 Code and text: MIT licence (see `LICENSE`).
