@@ -207,8 +207,8 @@ section + section { border-top: 1px solid var(--line); }
 .os { border: 1px solid var(--line-2); border-radius: var(--radius); padding: 1.6rem; background: var(--ink-700); display: flex; flex-direction: column; gap: .9rem; }
 .os h3 { font-size: 1.4rem; display: flex; align-items: center; gap: .6rem; }
 .os h3 svg { width: 24px; height: 24px; }
-.os p { margin: 0; font-size: 14px; color: var(--fg-2); }
-.os .btn { justify-content: center; margin-top: auto; }
+.os p { margin: 0; font-size: 14px; color: var(--fg-2); min-height: 3em; }
+.os .btn { justify-content: center; }
 .os .meta-line { font-size: 12px; color: var(--fg-3); }
 .docs { display: flex; flex-direction: column; gap: .6rem; }
 .docs a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--ink-800); transition: border-color .2s; }
@@ -277,3 +277,8 @@ footer a { color: var(--fg-2); }
 .sw span { font-size: 13px; color: var(--fg-3); line-height: 1.45; }
 @media (max-width: 860px) { .author-grid { grid-template-columns: minmax(0, 1fr); } .portrait { max-width: 340px; } }
 @media (max-width: 520px) { .sw { grid-template-columns: minmax(0, 1fr); } }
+
+/* Terminal command with a copy button */
+.cmd { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-top: .45rem; padding: .5rem .5rem .5rem .8rem; border: 1px solid var(--line); border-radius: 10px; background: var(--ink-900); }
+.cmd code { font: 500 12.5px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--fg); overflow-x: auto; white-space: nowrap; }
+.cmd .copy { position: static; flex: none; }
